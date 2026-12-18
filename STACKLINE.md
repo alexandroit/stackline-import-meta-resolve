@@ -5,8 +5,8 @@ Independent Stackline maintenance of `import-meta-resolve@4.2.0`. Original autho
 ## Install and migrate
 
 ```sh
-npm install @stackline/import-meta-resolve@1.0.4
-npm install import-meta-resolve@npm:@stackline/import-meta-resolve@1.0.4
+npm install @stackline/import-meta-resolve@1.0.5
+npm install import-meta-resolve@npm:@stackline/import-meta-resolve@1.0.5
 ```
 
 The second form retains the historical dependency key and imports. The release version is independent from the upstream API version. Embedded upstream version strings stay unchanged unless a documented source rebuild requires otherwise.
